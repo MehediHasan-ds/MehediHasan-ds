@@ -80,10 +80,11 @@ I'm an AI Engineer at RACO AI. I turn executive requirements into detailed speci
 
 
 
-### **[NewsClassify: Bangla News Categories](https://github.com/MehediHasan-ds/NewsClassify-bangla-news-category-classification)**
-*2025 | Personal*
-- Classifies Bangla news articles with a fine-tuned Bangla BERT model (sagorsarker/bangla-bert).
-
+### **AI Voice-Based Lead Generation & Client Acquisition Platform** | [Demo Video](https://drive.google.com/file/d/19C94kjF1s--gxYwzH5AMLhYjYsHYqSpy/view?usp=sharing)
+*Jul – Aug 2025 | Client project at SM Technology · Voice AI, Agent Design & Backend Engineering*
+- Integrated Twilio and ElevenLabs for scalable inbound and outbound calling, supporting 100 automated calls per batch.
+- Designed specialized AI agents with service-specific guidelines for dynamic conversations and automated meeting scheduling through Google Meet integration.
+- **Stack:** FastAPI, Twilio, ElevenLabs, MongoDB, WebSockets, WebRTC, Webhooks
 
 ### **Sentiment Analysis with BERT, RoBERTa and Phi-2**
 *Nov 2023 – Dec 2023 | Team Leader (Research)*
